@@ -205,7 +205,6 @@ struct AccountEntry
 
     Signer signers<MAX_SIGNERS>; // possible signers for this account
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
@@ -283,7 +282,6 @@ struct TrustLineEntry
     int64 limit;  // balance cannot be above this
     uint32 flags; // see TrustLineFlags
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
@@ -339,7 +337,6 @@ struct OfferEntry
     Price price;
     uint32 flags; // see OfferEntryFlags
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
@@ -357,7 +354,6 @@ struct DataEntry
     string64 dataName;
     DataValue dataValue;
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
@@ -443,7 +439,6 @@ struct ClaimableBalanceEntry
     // Amount of asset
     int64 amount;
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
@@ -574,7 +569,6 @@ struct LedgerEntry
     }
     data;
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
@@ -699,7 +693,6 @@ struct BucketMetadata
     // Indicates the protocol version used to create / merge this bucket.
     uint32 ledgerVersion;
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:

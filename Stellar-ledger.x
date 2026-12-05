@@ -39,7 +39,6 @@ struct StellarValue
     // max size is dictated by number of upgrade types (+ room for future)
     UpgradeType upgrades<6>;
 
-    // reserved for future use
     union switch (StellarValueType v)
     {
     case STELLAR_VALUE_BASIC:
@@ -126,7 +125,6 @@ struct LedgerHeader
                       // either 50  5000  50000 or 500000 depending on index
                       // skipList[0] mod(50), skipList[1] mod(5000), etc
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
@@ -291,7 +289,6 @@ struct TransactionHistoryResultEntry
     uint32 ledgerSeq;
     TransactionResultSet txResultSet;
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
@@ -305,7 +302,6 @@ struct LedgerHeaderHistoryEntry
     Hash hash;
     LedgerHeader header;
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:

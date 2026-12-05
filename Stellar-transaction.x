@@ -2073,7 +2073,6 @@ struct InnerTransactionResult
     }
     result;
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
@@ -2121,7 +2120,6 @@ struct TransactionResult
     }
     result;
 
-    // reserved for future use
     union switch (int v)
     {
     case 0:
